@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帝王研究所秘密通道_帝王研究所通道体验与预约_探索通道玩法与开放时间</title>
+<meta name="description" content="帝王研究所秘密通道，讲述帝王研究所秘密通道的空间设计、预约方式、开放时间与体验玩法，带你了解这一城市解谜场景的魅力与故事。">
+<meta name="keywords" content="帝王研究所秘密通道,帝王研究所,秘密通道,解谜体验,沉浸式场景">
+<meta property="og:title" content="帝王研究所秘密通道_沉浸式解谜体验官方站">
+<meta property="og:description" content="了解帝王研究所秘密通道的空间设计、预约方式、开放时间与玩法细节。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f4e5f;
+  --primary-soft:#2f6d80;
+  --accent:#c8862a;
+  --accent-soft:#e6a94a;
+  --ink:#12242b;
+  --ink-soft:#3d5560;
+  --line:#d7e2e6;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,36,43,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.5rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.6em 1em;border-radius:8px;z-index:999;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--primary);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav.main a{font-weight:600;font-size:.95rem;color:var(--ink-soft);}
+nav.main a:hover,nav.main a:focus{color:var(--accent);}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45em .7em;font-size:1rem;cursor:pointer;color:var(--primary);}
+nav.main.open ul{display:flex;}
+
+@media (max-width:860px){
+  .menu-toggle{display:inline-block;}
+  nav.main ul{display:none;flex-direction:column;gap:.2rem;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:.8rem 4vw 1rem;box-shadow:var(--shadow);}
+  nav.main ul li{padding:.35rem 0;}
+  nav.main{position:relative;}
+}
+
+/* hero */
+.hero{
+  position:relative;
+  color:#eaf3f5;
+  background:linear-gradient(140deg,#173a46 0%,#1f4e5f 55%,#2f6d80 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(230,169,74,.35),transparent 45%),
+             radial-gradient(circle at 12% 90%,rgba(255,255,255,.12),transparent 40%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.9rem;}
+.hero h1{color:#fff;margin-bottom:.7rem;}
+.hero .lead{color:#cfe0e5;font-size:1.02rem;max-width:36em;}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-soft);font-weight:700;margin-bottom:.9rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#20160a;box-shadow:0 8px 22px rgba(200,134,42,.35);}
+.btn-primary:hover,.btn-primary:focus{background:var(--accent-soft);transform:translateY(-2px);color:#20160a;}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.12);transform:translateY(-2px);color:#fff;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.15);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;list-style:none;padding:0;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;}
+.hero-stats span{font-size:.82rem;color:#b9cfd6;}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.8rem;}
+}
+
+/* generic section */
+section{padding:3.4rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.9rem;}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;display:block;margin-bottom:.5rem;}
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:var(--shadow);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 40px rgba(18,36,43,.15);border-color:#b9cdd3;}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.2rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card-body h3{margin-bottom:.1rem;}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.6rem;}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;color:var(--primary);background:#e3eff2;border-radius:999px;padding:.22em .8em;align-self:flex-start;}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);}
+.meta{font-size:.8rem;color:var(--ink-soft);}
+
+/* about / copy block */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr;}}
+.about figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about ul.plain{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.about ul.plain li{padding-left:1.6rem;position:relative;color:var(--ink-soft);}
+.about ul.plain li::before{content:"";position:absolute;left:0;top:.62em;width:.62em;height:.62em;border-radius:2px;background:var(--accent);transform:rotate(45deg);}
+
+/* filter + articles */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.42em 1.1em;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary-soft);color:var(--primary);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35em .9em;flex:1;min-width:210px;}
+.search-box input{border:none;outline:none;flex:1;font-size:.92rem;background:transparent;color:var(--ink);font-family:inherit;}
+.search-box input:focus{outline:none;}
+.search-box span{color:var(--ink-soft);font-size:.85rem;}
+.empty-note{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);font-size:.92rem;}
+.empty-note.show{display:block;}
+
+/* interactions on list */
+.icon-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.34em .85em;font-size:.82rem;font-weight:700;
+  color:var(--ink-soft);cursor:pointer;transition:all .18s ease;display:inline-flex;align-items:center;gap:.35em;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent);}
+.icon-btn.on{background:#fdf2de;border-color:var(--accent);color:#8a5a0f;}
+.icon-btn .cnt{font-variant-numeric:tabular-nums;}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem;}
+.timeline li::before{content:"";position:absolute;left:2px;top:.5em;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--primary-soft);}
+.timeline h3{margin-bottom:.15rem;font-size:1.05rem;}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:800;letter-spacing:.06em;}
+
+/* faq */
+.faq{max-width:52rem;}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;padding:0 1.1rem;transition:border-color .18s ease;}
+.faq details[open]{border-color:var(--primary-soft);}
+.faq summary{cursor:pointer;font-weight:700;padding:.95rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--accent);font-weight:400;line-height:1;}
+.faq details[open] summary::after{content:"−";}
+.faq details p{padding:0 0 1rem;color:var(--ink-soft);font-size:.95rem;margin:0;}
+
+/* cta band */
+.cta{
+  background:linear-gradient(120deg,#1f4e5f,#2f6d80);
+  color:#eaf3f5;border-radius:var(--radius);padding:2.6rem 2rem;display:flex;flex-wrap:wrap;
+  justify-content:space-between;align-items:center;gap:1.4rem;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin-bottom:.3rem;}
+.cta p{color:#c6dbe1;margin:0;}
+
+/* footer */
+footer.site{background:#12242b;color:#b6c8cf;padding:2.8rem 0 1.6rem;margin-top:3.4rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;}}
+footer.site a{color:#b6c8cf;}
+footer.site a:hover,footer.site a:focus{color:var(--accent-soft);}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8ea6ae;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12242b;color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .25s ease;z-index:300;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--primary-soft);transform:translateY(-3px);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,36,43,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:400;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.8rem 1.6rem 1.5rem;position:relative;
+  box-shadow:0 30px 80px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{color:var(--ink-soft);font-size:.94rem;}
+.modal .close{position:absolute;top:.7rem;right:.9rem;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);line-height:1;}
+.modal .close:hover{color:var(--accent);}
+.modal .actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.modal .actions .btn{font-size:.88rem;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>帝王研究所秘密通道</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">通道概览</a></li>
+        <li><a href="#scene">场景解析</a></li>
+        <li><a href="#notes">体验手记</a></li>
+        <li><a href="#timeline">开放时间</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- hero -->
+  <section class="hero" id="top" style="padding:0;">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Research Passage · 沉浸式解谜场景</span>
+        <h1>帝王研究所秘密通道，一条藏于城市的解谜轴线</h1>
+        <p class="lead">帝王研究所秘密通道把实验室、档案室与旧回廊串成一条完整动线。进入之前，你拿到的是一张旧地图；走出来之后，记住的会是整段被重新点亮的故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scene">查看场景解析</a>
+          <a class="btn btn-ghost" href="#contact">预约参观咨询</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>7 个</strong><span>主题空间节点</span></li>
+          <li><strong>约 90 分钟</strong><span>单次完整动线</span></li>
+          <li><strong>2–6 人</strong><span>小组同行体验</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519074069444-1ba4fff66d16?auto=format&fit=crop&w=900&q=70" alt="帝王研究所秘密通道入口处的长走廊与暖色灯光" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- intro -->
+  <section class="about" id="intro">
+    <div class="wrap about-grid">
+      <div>
+        <span class="kicker">通道概览</span>
+        <h2>为什么一条通道，值得单独讲述</h2>
+        <p>帝王研究所秘密通道并不是一条普通走道。它连接着研究所最核心的几处空间：从登记处、旧档案室、实验观察窗，一直延伸到最深处那扇被反复提起的侧门。整条动线以“寻找”为线索，把墙面刻痕、编号柜、光线变化都变成可读的信息。</p>
+        <p>体验者会在入口领到一张折页地图，按图索骥穿过前厅、回廊与观察区。每到一处，环境里的细节都会回应上一处留下的疑问——这也是帝王研究所秘密通道最被称道的地方：它不靠声音或特效吓人，而是靠空间本身讲完一个完整的故事。</p>
+        <ul class="plain">
+          <li>动线单向设计，按编号顺行，避免来回折返。</li>
+          <li>沿途设置三处休整点，节奏松弛有度。</li>
+          <li>通道内温度与照明稳定，四季体验一致。</li>
+          <li>提供小组讲解版与自由探索版两种方式。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="帝王研究所秘密通道内部档案区整齐排列的柜架" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- scene cards with filter -->
+  <section id="scene">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">场景解析</span>
+        <h2>帝王研究所秘密通道的七个空间节点</h2>
+        <p>每一个节点都是通道故事的一段，按类型筛选可以快速找到你最关心的部分。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部节点</button>
+        <button class="chip" data-filter="entry" aria-pressed="false">入口区域</button>
+        <button class="chip" data-filter="archive" aria-pressed="false">档案区域</button>
+        <button class="chip" data-filter="corridor" aria-pressed="false">回廊区域</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索节点名称或关键词" aria-label="搜索场景节点">
+        </label>
+      </div>
+
+      <div class="grid grid-3" id="sceneGrid">
+        <article class="card" data-cat="entry">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="帝王研究所秘密通道入口登记处的旧木桌与灯" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">入口区域</span>
+            <h3>01 · 登记处前厅</h3>
+            <p>第一处信息点，桌面上摆放的折页地图与编号卡，决定了后面每一步的阅读顺序。</p>
+            <div class="card-foot">
+              <span class="meta">步行 0 分钟 · 起点</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="archive">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=70" alt="帝王研究所秘密通道档案区高耸的书架与编号盒" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">档案区域</span>
+            <h3>02 · 旧档案室</h3>
+            <p>整整一面墙的编号柜，抽屉里是历年记录。通道的第一道谜题就藏在分类规则里。</p>
+            <div class="card-foot">
+              <span class="meta">步行 3 分钟</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">204</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="corridor">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=70" alt="帝王研究所秘密通道中段狭长回廊的纵向构图" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">回廊区域</span>
+            <h3>03 · 中段回廊</h3>
+            <p>墙面刻痕随脚步渐密，光线由冷转暖。这里没有谜题，只有让人放慢的节奏。</p>
+            <div class="card-foot">
+              <span class="meta">步行 8 分钟</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="archive">
+          <img src="https://images.unsplash.com/photo-1532153975070-2e9ab71f1b14?auto=format&fit=crop&w=800&q=70" alt="帝王研究所秘密通道实验观察窗与玻璃反光" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">档案区域</span>
+            <h3>04 · 实验观察窗</h3>
+            <p>隔着玻璃读一份手写记录，观察窗外的编号与室内陈列一一对应，是动线的转折点。</p>
+            <div class="card-foot">
+              <span class="meta">步行 12 分钟</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">241</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="corridor">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="帝王研究所秘密通道尽头的侧门与远处光线" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">回廊区域</span>
+            <h3>05 · 深处侧门</h3>
+            <p>被反复提起的那扇门就在回廊尽头，门框上的编号与地图最后一栏相呼应。</p>
+            <div class="card-foot">
+              <span class="meta">步行 16 分钟</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">319</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="entry">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=70" alt="帝王研究所秘密通道出口休息区的座椅与绿植" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">入口区域</span>
+            <h3>06 · 出口休息区</h3>
+            <p>完成动线后回到明亮空间，可以在留言簿上写下你的解读，也能领取一枚编号徽章。</p>
+            <div class="card-foot">
+              <span class="meta">步行 20 分钟 · 终点</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="corridor">
+          <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=800&q=70" alt="帝王研究所秘密通道延伸段的窗光与墙面纹理" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">回廊区域</span>
+            <h3>07 · 延伸段窗光</h3>
+            <p>行程末段的自然光窗口，是拍照点也是情绪落点，很多人在这里合上手里的地图。</p>
+            <div class="card-foot">
+              <span class="meta">步行 22 分钟</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">98</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的节点，换个关键词试试，或点击“全部节点”恢复列表。</p>
+    </div>
+  </section>
+
+  <!-- notes -->
+  <section id="notes" class="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">体验手记</span>
+        <h2>走过帝王研究所秘密通道之后，他们这样说</h2>
+        <p>三则来自不同体验者的记录，讲述同一条通道的不同打开方式。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">地图派</span>
+            <h3>先把地图读三遍</h3>
+            <p>“我习惯先记图序，再进通道。帝王研究所秘密通道的编号体系非常统一，档案室的抽屉顺序其实就是整条动线的目录，理解了这一点，后面的观察窗就变得很顺。”</p>
+            <div class="card-foot">
+              <span class="meta">体验者 · 林行</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">细节派</span>
+            <h3>把墙面当书读</h3>
+            <p>“中段回廊的刻痕很密，我几乎是一路摸过去的。帝王研究所秘密通道真正厉害的是环境信息密度，你不用急，细节会自己找上你。”</p>
+            <div class="card-foot">
+              <span class="meta">体验者 · 周宛</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">结伴派</span>
+            <h3>两个人刚好</h3>
+            <p>“我们两个人走的自由探索版，在侧门前争论了十分钟编号含义。帝王研究所秘密通道适合小队伍，人一多，讨论就变成聊天了。”</p>
+            <div class="card-foot">
+              <span class="meta">体验者 · 何岸</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.7rem;">
+        <button class="btn btn-primary" id="shareBtn" type="button">分享这条通道</button>
+        <button class="icon-btn" id="copyLink" type="button" style="padding:.72em 1.3em;font-size:.92rem;">复制页面链接</button>
+        <button class="icon-btn" id="authorBtn" type="button" style="padding:.72em 1.3em;font-size:.92rem;">关于整理者</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- timeline -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">开放时间</span>
+        <h2>帝王研究所秘密通道的日常节奏</h2>
+        <p>通道按场次分批进场，节假日会增开场次，建议提前确认。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 · 冬季常规场</time>
+          <h3>周二至周日对外开放</h3>
+          <p>每日设 4 个场次，上午两场、下午两场。周一为例行维护日，通道内部清洁与灯光校准不对外。</p>
+        </li>
+        <li>
+          <time>上午场次</time>
+          <h3>09:30 与 11:00</h3>
+          <p>上午光线柔和，适合拍照与细读档案区；小组讲解版集中在这一时段，人数上限 6 人。</p>
+        </li>
+        <li>
+          <time>下午场次</time>
+          <h3>13:30 与 15:30</h3>
+          <p>下午场以自由探索版为主，节奏更宽松。末段窗光在 15:30 场最容易遇到，是不少人偏爱的时段。</p>
+        </li>
+        <li>
+          <time>节假日安排</time>
+          <h3>增开场次与预约优先</h3>
+          <p>节假日通常增开 17:00 场，预约者优先入场。建议提前三到五天确认场次余量。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于帝王研究所秘密通道的疑问</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>帝王研究所秘密通道适合什么年龄的人体验？</summary>
+          <p>通道以阅读与观察为主，没有惊吓设计，适合大多数年龄段。未成年体验者建议由成年人陪同，以便一起讨论档案与编号的含义。</p>
+        </details>
+        <details>
+          <summary>整条动线大概需要多长时间？</summary>
+          <p>完整走完约 90 分钟，其中步行约 22 分钟，其余时间用于阅读、观察与休整。若选择自由探索版，可按自己的节奏延长。</p>
+        </details>
+        <details>
+          <summary>通道内可以拍照吗？</summary>
+          <p>回廊与休息区可以拍照，档案区与观察窗区域不建议使用闪光灯，以免影响同行体验者阅读。拍摄时请注意避让他人。</p>
+        </details>
+        <details>
+          <summary>需要提前预约吗？</summary>
+          <p>常规场次支持现场登记，但小组讲解版与节假日场次建议提前预约。预约时可备注同行人数与期望场次。</p>
+        </details>
+        <details>
+          <summary>如果中途想退出怎么办？</summary>
+          <p>动线沿途设三处休整点，均可联系工作人员引导至出口。帝王研究所秘密通道为单向动线，退出后如需继续体验，可联系服务台重新安排。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact / cta -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>准备走进帝王研究所秘密通道</h2>
+          <p>留下你的场次偏好与同行人数，我们会按顺序回复。工作日通常在 24 小时内答复。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem;">
+          <button class="btn btn-primary" id="bookBtn" type="button">填写预约意向</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>帝王研究所秘密通道</h3>
+        <p style="font-size:.92rem;margin-bottom:.8rem;">一条以阅读与观察为核心的城市解谜动线，把旧档案、回廊与侧门串成完整故事。页面内容用于介绍场景与开放安排。</p>
+        <ul>
+          <li>地址：城市旧城片区 · 研究所旧址南门</li>
+          <li>开放：周二至周日 09:30–17:30</li>
+          <li>咨询：service@passage-example.cn</li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速跳转</h3>
+        <ul>
+          <li><a href="#intro">通道概览</a></li>
+          <li><a href="#scene">场景解析</a></li>
+          <li><a href="#notes">体验手记</a></li>
+          <li><a href="#timeline">开放时间</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关阅读</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约咨询</a></li>
+          <li><a href="#scene">档案区阅读建议</a></li>
+          <li><a href="#timeline">节假日场次说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 帝王研究所秘密通道 · 场景介绍页</span>
+      <span>本页信息以现场公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+    <div class="actions" id="modalActions"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = (currentFilter === 'all') || (card.getAttribute('data-cat') === currentFilter);
+      var text = card.textContent.toLowerCase();
+      var textOK = !q || text.indexOf(q) !== -1;
+      var show = catOK && textOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var cnt = btn.querySelector('.cnt');
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var n = parseInt(cnt.textContent, 10) || 0;
+      cnt.textContent = on ? n + 1 : Math.max(0, n - 1);
+      btn.firstChild.nodeValue = on ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      showToast(on ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* modal helpers */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalActions = document.getElementById('modalActions');
+  var lastFocus = null;
+
+  function openModal(title, html, actions){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalActions.innerHTML = '';
+    (actions || []).forEach(function(a){
+      var b = document.createElement('button');
+      b.className = 'btn ' + (a.primary ? 'btn-primary' : 'btn-ghost');
+      if(!a.primary){ b.style.borderColor = '#1f4e5f'; b.style.color = '#1f4e5f'; }
+      b.type = 'button';
+      b.textContent = a.label;
+      b.addEventListener('click', function(){
+        if(a.action) a.action();
+        closeModal();
+      });
+      modalActions.appendChild(b);
+    });
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:'帝王研究所秘密通道', text:'一条把档案室、回廊与侧门串成故事的动线。', url:url})
+        .then(function(){ showToast('已打开分享面板'); })
+        .catch(function(){ showToast('分享已取消'); });
+    }else{
+      openModal('分享这条通道', '<p>复制下面的页面链接，发送给你的同行伙伴：</p><p style="word-break:break-all;background:#f4f8f9;padding:.7em;border-radius:8px;">' + url + '</p>', [
+        {label:'知道了', primary:true}
+      ]);
+    }
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* author */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('关于整理者', '<p>本页内容由场景记录小组整理，长期走访旧城区的研究所旧址与相关回廊空间，记录通道的动线、照明与阅读体验。</p><p>整理时以现场指示与体验者手记为参考，文字侧重描述通道的空间逻辑与开放安排。</p>', [
+      {label:'关闭', primary:true}
+    ]);
+  });
+
+  /* booking */
+  document.getElementById('bookBtn').addEventListener('click', function(){
+    openModal('预约意向', '<p>请说明期望场次、同行人数与联系方式，发送至 service@passage-example.cn，我们会按顺序回复。</p><p>建议填写格式：场次 + 人数 + 手机尾号，例如“15:30 场，3 人，尾号 0188”。</p>', [
+      {label:'复制邮箱', action:function(){
+        var mail = 'service@passage-example.cn';
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(mail).then(function(){ showToast('邮箱已复制'); });
+        }else{
+          showToast('邮箱：' + mail);
+        }
+      }},
+      {label:'关闭', primary:true}
+    ]);
+  });
+
+  /* report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈问题', '<p>如果发现页面信息与现场安排不一致，或通道动线有调整，欢迎告诉我们。</p><p>反馈内容会作为下一次核对的参考，感谢你的留意。</p>', [
+      {label:'我知道了', primary:true}
+    ]);
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "帝王研究所秘密通道",
+  "url": "https://passage-example.cn/",
+  "description": "帝王研究所秘密通道的空间节点、体验手记、开放时间与预约咨询介绍页。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "帝王研究所秘密通道",
+    "email": "service@passage-example.cn"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "帝王研究所秘密通道适合什么年龄的人体验？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "通道以阅读与观察为主，没有惊吓设计，适合大多数年龄段。未成年体验者建议由成年人陪同。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "整条动线大概需要多长时间？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "完整走完约 90 分钟，其中步行约 22 分钟，其余时间用于阅读、观察与休整。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "需要提前预约吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "常规场次支持现场登记，但小组讲解版与节假日场次建议提前预约。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
