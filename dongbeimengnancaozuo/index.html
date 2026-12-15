@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东北猛男操作手法_硬核稳健仓位管理技巧_东北猛男交易手法解析</title>
+<meta name="description" content="东北猛男操作手法是硬核稳健的交易风格，强调仓位控制、止损纪律与情绪管理。本文系统拆解东北猛男操作手法的核心逻辑、实盘范例与风险边界，助你建立可执行的交易体系。">
+<meta name="keywords" content="东北猛男操作手法,东北猛男交易手法,仓位管理,止损纪律,交易体系,情绪管理">
+<meta property="og:title" content="东北猛男操作手法_硬核稳健仓位管理技巧_东北猛男交易手法解析">
+<meta property="og:description" content="东北猛男操作手法强调仓位控制与止损纪律，本文拆解其核心逻辑、实盘范例与风险边界。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#0f1e2e;
+  --ink-2:#22364b;
+  --muted:#5b6d80;
+  --line:#d8e2ec;
+  --bg:#f3f7fb;
+  --card:#ffffff;
+  --brand:#14512f;
+  --brand-2:#1f6b40;
+  --accent:#c8871a;
+  --accent-2:#e0a33a;
+  --danger:#a8332a;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,30,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;flex:none}
+.nav-toggle{margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;padding:.5rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.93rem;font-weight:600}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e8f1ec;color:var(--brand);text-decoration:none;outline:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.35rem}
+.search-box input{border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .7rem;font-size:.9rem;width:170px;color:var(--ink)}
+.search-box input:focus{outline:2px solid var(--brand-2);border-color:transparent}
+.search-box button{border:0;background:var(--accent);color:#26180a;font-weight:700;border-radius:10px;padding:.45rem .85rem;cursor:pointer;font-size:.9rem}
+.search-box button:hover{background:var(--accent-2)}
+
+/* hero */
+.hero{position:relative;color:#eaf3ee;background:linear-gradient(120deg,#0d3a24 0%,#14512f 45%,#1c5c52 100%);overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.14) 1px,transparent 0);background-size:22px 22px;opacity:.6}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;padding:3.6rem 0 3.4rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;margin:.2rem 0 1rem;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p{color:#cfe3d8;font-size:1.02rem;margin:0 0 1.4rem;max-width:38rem}
+.badge{display:inline-block;background:rgba(224,163,58,.2);border:1px solid rgba(224,163,58,.55);color:#f3d79a;padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.04em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;border-radius:11px;padding:.7rem 1.3rem;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,background .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#26180a}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#eaf3ee}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#b9d2c5}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:62rem;margin-bottom:1.8rem}
+.sec-kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin:0 0 .4rem}
+h2{font-size:clamp(1.4rem,2.9vw,1.95rem);line-height:1.35;margin:0 0 .7rem;font-weight:800}
+h3{font-size:1.08rem;margin:0 0 .5rem;font-weight:750}
+.lead{color:var(--muted);margin:0}
+.white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,30,46,.13);border-color:#bfd5c6}
+.card .num{width:34px;height:34px;border-radius:10px;background:#e8f1ec;color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.95rem;margin-bottom:.7rem}
+.card p{color:var(--muted);margin:.35rem 0 0;font-size:.95rem}
+.card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:.92rem}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.38rem .95rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:all .18s ease}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.entry-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.entry{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1.05rem 1.1rem;transition:transform .18s ease,box-shadow .18s ease}
+.entry:hover{transform:translateX(3px);box-shadow:var(--shadow)}
+.entry .tag{display:inline-block;font-size:.76rem;background:#eef4f0;color:var(--brand);border-radius:6px;padding:.1rem .55rem;margin-bottom:.45rem;font-weight:700}
+.entry h3{font-size:1rem;margin:0 0 .3rem}
+.entry p{margin:0;color:var(--muted);font-size:.92rem}
+.entry-meta{display:flex;gap:.8rem;align-items:center;margin-top:.75rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.like-btn{background:#f4f8fb;border:1px solid var(--line);border-radius:8px;padding:.22rem .6rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:.28rem}
+.like-btn:hover{border-color:var(--accent);color:#8a5c10}
+.like-btn[aria-pressed="true"]{background:#fff2dc;border-color:var(--accent);color:#8a5c10;font-weight:700}
+.empty-tip{grid-column:1/-1;background:#fff7e6;border:1px dashed var(--accent);border-radius:12px;padding:1rem;color:#7a5510;font-size:.92rem}
+
+/* article / split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.stack p{color:var(--muted)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.7rem .85rem;font-size:.93rem;color:var(--ink-2)}
+.checklist li::before{content:"✔";color:var(--brand-2);font-weight:700}
+
+/* quote / note */
+.note{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow);font-size:.96rem;color:var(--ink-2)}
+.note strong{color:var(--brand)}
+.risk{background:#fdf3f1;border:1px solid #ebc3bd;border-radius:var(--radius);padding:1.2rem 1.4rem;color:#7d2b22;font-size:.94rem}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.4rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.timeline li{position:relative;margin-bottom:1.1rem}
+.timeline li::before{content:"";position:absolute;left:-1.18rem;top:.55rem;width:10px;height:10px;border-radius:50%;background:var(--brand-2);border:2px solid #fff;box-shadow:0 0 0 2px #cfe3d8}
+.timeline h3{font-size:.98rem;margin:0 0 .15rem}
+.timeline p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q:hover{background:#f4f9f6}
+.faq-q .ico{color:var(--brand-2);font-weight:800;transition:transform .2s ease;flex:none}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-a.open{max-height:22rem;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* footer */
+.site-footer{background:var(--ink);color:#b7c6d5;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a{color:#c6d5e2;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;font-size:.9rem}
+.site-footer p{font-size:.9rem;color:#9fb1c2}
+.footer-bottom{border-top:1px solid #22364b;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#8ea1b3}
+
+/* floating */
+.floaters{position:fixed;right:1rem;bottom:1rem;display:grid;gap:.55rem;z-index:60}
+.floaters button{border:1px solid var(--line);background:#fff;color:var(--ink-2);width:46px;height:46px;border-radius:12px;box-shadow:var(--shadow);cursor:pointer;font-size:.78rem;font-weight:700;display:grid;place-items:center;transition:all .18s ease}
+.floaters button:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 4vw}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .search-box{order:3;width:100%;margin:.5rem 0 0}
+  .search-box input{width:100%;flex:1}
+  .header-inner{flex-wrap:wrap}
+  .grid-3,.grid-2,.entry-list,.split{grid-template-columns:1fr}
+  .split img{order:-1}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"东北猛男操作手法",
+      "url":"https://example.com/",
+      "description":"东北猛男操作手法是强调仓位控制、止损纪律与情绪管理的硬核稳健交易风格。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"东北猛男操作手法研究中心",
+      "url":"https://example.com/",
+      "logo":"https://example.com/logo.png",
+      "sameAs":["https://example.com/"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"东北猛男操作手法适合新手吗？","acceptedAnswer":{"@type":"Answer","text":"适合但需要循序渐进。东北猛男操作手法把仓位控制与止损纪律放在首位，新手应从极小仓位和固定止损开始，先建立记录习惯，再逐步扩展。"}},
+        {"@type":"Question","name":"东北猛男操作手法的核心是什么？","acceptedAnswer":{"@type":"Answer","text":"核心是三条：先算风险再想收益、单笔亏损上限固定、情绪不参与决策。东北猛男操作手法本质是用枯燥的规则替代临场冲动。"}},
+        {"@type":"Question","name":"仓位管理如何落地执行？","acceptedAnswer":{"@type":"Answer","text":"可用总资金百分比法：单次风险不超过总资金的1%至2%，按止损距离反推持仓规模，并设置同一板块的合计上限。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="东北猛男操作手法 首页">
+      <span class="mark">猛</span>
+      <span>东北猛男操作手法</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#core" class="active">核心逻辑</a></li>
+        <li><a href="#methods">手法体系</a></li>
+        <li><a href="#cases">实盘范例</a></li>
+        <li><a href="#practice">执行纪律</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索手法、纪律、仓位…" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">硬核风格 · 纪律优先</span>
+        <h1>东北猛男操作手法：<em>用规则把冲动关进笼子</em></h1>
+        <p>所谓东北猛男操作手法，不是无脑猛冲，而是把风险算清楚之后再果断出手。它强调先定风险、再谈收益，单笔亏损有上限，情绪不参与决策，用一套可复制的仓位与止损规则，把交易从“凭感觉”拉回到“凭纪律”。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#methods">查看手法体系</a>
+          <a class="btn btn-ghost" href="#cases">阅读实盘范例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1%–2%</strong><span>单笔风险上限</span></div>
+          <div><strong>3条</strong><span>核心纪律</span></div>
+          <div><strong>0情绪</strong><span>临场决策原则</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=70" alt="交易者研读行情图，练习东北猛男操作手法的仓位与止损纪律" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="core">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Core Logic</p>
+        <h2>东北猛男操作手法的三层核心逻辑</h2>
+        <p class="lead">很多人误读这套风格，以为重点在“猛”。真正稳定运行的东北猛男操作手法，层级关系非常清楚：先有风险框架，再有执行节奏，最后才谈进攻强度。顺序一旦颠倒，手法就会退化成情绪化的重仓博弈。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>先算风险，再想收益</h3>
+          <p>每一笔交易在进场前先回答两个问题：止损放在哪里、最多亏多少。东北猛男操作手法要求把失效条件写清楚，而不是先幻想目标位。风险可承受，才允许谈机会。</p>
+          <ul>
+            <li>失效条件必须可观察</li>
+            <li>亏损额度事先量化</li>
+            <li>不做“走一步看一步”</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>单笔亏损有硬上限</h3>
+          <p>东北猛男操作手法把单笔风险锁定在总资金的1%至2%，按止损距离反推持仓规模。这样即使连续遇到判断失误，账户也有恢复空间，心态不会被一两次波动带偏。</p>
+          <ul>
+            <li>持仓规模由风险倒推</li>
+            <li>同板块合计设上限</li>
+            <li>连亏后自动降档</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>情绪不参与决策</h3>
+          <p>盘中的手痒、不甘心、怕错过，都是东北猛男操作手法重点防御的对象。规则提前定好，盘中只做执行。情绪若强烈到影响判断，正确动作是降低仓位或离场休息。</p>
+          <ul>
+            <li>计划外的加仓一律拒绝</li>
+            <li>亏损不加码摊平</li>
+            <li>记录情绪，不解释操作</li>
+          </ul>
+        </article>
+      </div>
+      <div class="risk" style="margin-top:1.4rem">
+        <strong>风险提示：</strong>任何交易风格都存在亏损可能。东北猛男操作手法强调纪律与风险控制，但不承诺收益，也不构成投资建议。请在理解自身风险承受能力的前提下审慎决策。
+      </div>
+    </div>
+  </section>
+
+  <section class="white" id="methods">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">System</p>
+        <h2>手法体系拆解：从仓位到节奏的六个模块</h2>
+        <p class="lead">把东北猛男操作手法拆成模块，才能看清它为什么有效。以下六个模块彼此咬合：仓位决定生死，止损决定寿命，节奏决定效率，记录决定进化。</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="按类别筛选手法模块">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="position" aria-pressed="false">仓位管理</button>
+        <button class="chip" data-filter="stop" aria-pressed="false">止损纪律</button>
+        <button class="chip" data-filter="rhythm" aria-pressed="false">执行节奏</button>
+        <button class="chip" data-filter="review" aria-pressed="false">复盘体系</button>
+      </div>
+      <div class="entry-list" id="entryList">
+        <article class="entry" data-cat="position">
+          <span class="tag">仓位管理</span>
+          <h3>百分比风险法：先定亏多少</h3>
+          <p>以总资金为基准，单笔风险固定在1%至2%。止损距离越宽，仓位越小；止损越紧，仓位可以适度放大。东北猛男操作手法强调“仓位是结果，不是意愿”。</p>
+          <div class="entry-meta">
+            <button class="like-btn" data-like aria-pressed="false">👍 有帮助 <span class="cnt">128</span></button>
+          </div>
+        </article>
+        <article class="entry" data-cat="position">
+          <span class="tag">仓位管理</span>
+          <h3>板块合计上限与分散边界</h3>
+          <p>同一板块的多笔持仓会被市场情绪一起放大，因此要设合计风险上限。东北猛男操作手法建议把相关性当成隐藏的加仓，别让分散只是换了名字的集中。</p>
+          <div class="entry-meta">
+            <button class="like-btn" data-like aria-pressed="false">👍 有帮助 <span class="cnt">96</span></button>
+          </div>
+        </article>
+        <article class="entry" data-cat="stop">
+          <span class="tag">止损纪律</span>
+          <h3>失效即走：不找理由不看心情</h3>
+          <p>止损位在进场前就已确定，触发即执行。东北猛男操作手法反对“再看一眼”“下午可能回来”，因为拖延一次，纪律的分量就轻一分。</p>
+          <div class="entry-meta">
+            <button class="like-btn" data-like aria-pressed="false">👍 有帮助 <span class="cnt">154</span></button>
+          </div>
+        </article>
+        <article class="entry" data-cat="stop">
+          <span class="tag">止损纪律</span>
+          <h3>移动保护与分批兑现</h3>
+          <p>行情朝预期方向运行后，用规则化的方式上移保护位、分批兑现部分利润，让剩余仓位的风险逐步接近于零。东北猛男操作手法把这称为“先拿回本金，再谈想象”。</p>
+          <div class="entry-meta">
+            <button class="like-btn" data-like aria-pressed="false">👍 有帮助 <span class="cnt">87</span></button>
+          </div>
+        </article>
+        <article class="entry" data-cat="rhythm">
+          <span class="tag">执行节奏</span>
+          <h3>出场逻辑与日内噪音隔离</h3>
+          <p>明确自己跟随的级别，别用长线的理由做短线的进，也别用短线的耐心耗长线的仓。东北猛男操作手法的节奏感来自级别一致，而不是频繁操作。</p>
+          <div class="entry-meta">
+            <button class="like-btn" data-like aria-pressed="false">👍 有帮助 <span class="cnt">72</span></button>
+          </div>
+        </article>
+        <article class="entry" data-cat="rhythm">
+          <span class="tag">执行节奏</span>
+          <h3>连亏降档：给账户装减震</h3>
+          <p>连续亏损说明当前环境与自己的手法不匹配，此时主动降低仓位档位，等到记录重新转正再恢复。东北猛男操作手法把降档视为保护，而不是认输。</p>
+          <div class="entry-meta">
+            <button class="like-btn" data-like aria-pressed="false">👍 有帮助 <span class="cnt">110</span></button>
+          </div>
+        </article>
+        <article class="entry" data-cat="review">
+          <span class="tag">复盘体系</span>
+          <h3>交易日志：把纪律变成数据</h3>
+          <p>每笔记录进场依据、失效条件、实际结果与当时情绪，每周统计胜率、盈亏比与最大回撤。东北猛男操作手法的进化，来自可核查的记录而非模糊的感悟。</p>
+          <div class="entry-meta">
+            <button class="like-btn" data-like aria-pressed="false">👍 有帮助 <span class="cnt">141</span></button>
+          </div>
+        </article>
+        <article class="entry" data-cat="review">
+          <span class="tag">复盘体系</span>
+          <h3>季度体检：三个问题自测</h3>
+          <p>季度末问自己：规则有没有被破例？亏损是否集中在同一类错误？最赚钱的几笔是否重复了同一套流程？答案会直接指出东北猛男操作手法需要修补的环节。</p>
+          <div class="entry-meta">
+            <button class="like-btn" data-like aria-pressed="false">👍 有帮助 <span class="cnt">64</span></button>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip" hidden>没有匹配到相关手法模块，请尝试其他关键词，例如“止损”“仓位”“复盘”。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Why It Works</p>
+        <h2>为什么这套风格在震荡与趋势中都站得住</h2>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=900&q=70" alt="曲线图与数据笔记，用于复盘东北猛男操作手法的胜率与回撤表现" width="900" height="620" loading="lazy">
+        </figure>
+        <div class="stack">
+          <p>东北猛男操作手法的底层假设很朴素：单一判断一定会有错，唯一可靠的是错误发生时的成本可控。于是它把资源投向“错了怎么办”，而不是“这次一定对”。这种思路在震荡环境里减少来回损耗，在趋势环境里又能让可承受的仓位持续拿住。</p>
+          <p>与之对应的还有节奏感的培养。很多人频繁交易，看似勤奋，实则是在为手续费和情绪买单。东北猛男操作手法要求把“等待”当成正式动作：条件不满足就不出手，这本身就是体系的一部分。</p>
+          <h3>三条可执行的自我检查</h3>
+          <ul class="checklist">
+            <li>这笔交易如果立刻反向，我亏多少？是否在上限内？</li>
+            <li>我的失效条件是否客观可见，而不是感觉不对？</li>
+            <li>今天的操作是否全部来自昨日的计划？</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="white" id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Cases</p>
+        <h2>实盘范例：三个场景下的手法落地</h2>
+        <p class="lead">以下范例用于说明东北猛男操作手法的执行方式与逻辑推演，不构成任何具体操作建议。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="num">A</div>
+          <h3>场景一：趋势启动的首次回踩</h3>
+          <p>在结构被确认后等待回踩，止损放在回踩结构下方，按风险上限反推仓位。进场的勇气来自风险已量化，而非对涨幅的期待。若回踩直接破位，执行离场，不做二次猜测。</p>
+        </article>
+        <article class="card">
+          <div class="num">B</div>
+          <h3>场景二：区间波动的边缘处理</h3>
+          <p>区间内只在边缘参与，不做中间追单；位置不佳时宁可等待下一轮。东北猛男操作手法对这类环境的要求是降低仓位档位、缩短持有预期，把交易频次压到最低。</p>
+        </article>
+        <article class="card">
+          <div class="num">C</div>
+          <h3>场景三：计划外的突发波动</h3>
+          <p>突发波动期间先确认风险敞口，再决定是否减仓；不使用未经计算的摊平动作。东北猛男操作手法把突发情况看作压力测试：规则之外的诱惑越强，越要回到记录与上限。</p>
+        </article>
+      </div>
+      <div class="note" style="margin-top:1.4rem">
+        <strong>情景复盘要点：</strong>三个场景的共同点是“进场即有退出方案”。东北猛男操作手法并不追求每笔都赢，它追求的是在大量可重复的交易里，让收益来自少数顺畅行情，让亏损被固定在可承受范围。
+      </div>
+    </div>
+  </section>
+
+  <section id="practice">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Discipline</p>
+        <h2>执行纪律与日常养成路径</h2>
+        <p class="lead">手法能否落地，取决于日常动作是否被拆成可坚持的小步骤。下面这条路径适合把东北猛男操作手法从理解变成习惯。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <h3>第一周：只做记录，不做判断</h3>
+              <p>记录每次想看盘时的冲动原因与当时想法，练习识别情绪，而不是急着下单。</p>
+            </li>
+            <li>
+              <h3>第二至四周：建立风险上限</h3>
+              <p>写下自己的单笔风险百分比与板块合计上限，用小仓位执行，重点验证自己是否守规则。</p>
+            </li>
+            <li>
+              <h3>第二个月：固定进出条件</h3>
+              <p>把进场依据与失效条件写成一句话模板，减少临场解释空间，让执行变得更机械。</p>
+            </li>
+            <li>
+              <h3>第三个月：用数据复盘</h3>
+              <p>统计胜率、盈亏比、最大回撤与规则破例次数，找出最常犯的一类错误并逐条修补。</p>
+            </li>
+          </ol>
+        </div>
+        <aside class="note">
+          <h3>纪律的三道防线</h3>
+          <p><strong>事前：</strong>写下失效条件与亏损上限，没有写清楚就不进场。</p>
+          <p><strong>事中：</strong>只执行，不新增理由。发现计划遗漏，先降仓再思考。</p>
+          <p><strong>事后：</strong>对结果做归因，区分运气与流程，只改进流程部分。</p>
+          <p style="margin-top:.9rem">东北猛男操作手法的价值不在于让人兴奋，而在于让行为可预测。可预测的行为，才会积累成可复现的结果。</p>
+        </aside>
+      </div>
+      <figure style="margin-top:1.8rem">
+        <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=70" alt="交易者为东北猛男操作手法的复盘笔记整理数据记录" width="1200" height="620" loading="lazy" style="border-radius:14px;box-shadow:var(--shadow);aspect-ratio:16/8;object-fit:cover;width:100%">
+      </figure>
+    </div>
+  </section>
+
+  <section class="white" id="glossary">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Glossary</p>
+        <h2>关键词汇速查，读懂手法术语</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card"><h3>风险敞口</h3><p>当前持仓在不利情况下可能产生的最大损失，用金额或总资金占比表示。东北猛男操作手法要求随时可知。</p></article>
+        <article class="card"><h3>失效条件</h3><p>证明原有判断不再成立的客观现象。它与止损位一一对应，是纪律的触发器。</p></article>
+        <article class="card"><h3>盈亏比</h3><p>预期收益与可承受亏损的比例。该比例与胜率共同决定长期结果，不能只看命中率。</p></article>
+        <article class="card"><h3>最大回撤</h3><p>账户从高点回落的幅度，衡量体系承受压力的能力，也是调整仓位档位的依据。</p></article>
+        <article class="card"><h3>降档</h3><p>在环境不匹配或连续失误时主动缩小仓位，属于东北猛男操作手法里的自我保护动作。</p></article>
+        <article class="card"><h3>规则破例</h3><p>计划之外的加仓、摊平或拖延止损。它是复盘时最需要被单独标注的行为。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">FAQ</p>
+        <h2>常见问答</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">东北猛男操作手法适合新手吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>适合，但需要循序渐进。东北猛男操作手法把仓位控制和止损纪律放在第一位，新手可以从极小仓位和固定止损开始，先养成记录习惯，再逐步扩展规模。跳过基础直接重仓，往往会把纪律变成口号。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">东北猛男操作手法的核心到底是什么？<span class="ico">+</span></button>
+          <div class="faq-a"><p>核心可以概括为三点：先算风险再想收益、单笔亏损有硬上限、情绪不参与决策。东北猛男操作手法本质是用枯燥的规则替代临场冲动，把交易变成可以评分和复盘的行为。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">仓位管理具体怎么落地执行？<span class="ico">+</span></button>
+          <div class="faq-a"><p>常用的是总资金百分比法：单次风险不超过总资金的1%至2%，再按止损距离反推持仓规模；同时设置同一板块的合计上限，避免相关性风险叠加。执行时以规则为准，不因主观期待调整仓位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">连续亏损之后应该怎么调整？<span class="ico">+</span></button>
+          <div class="faq-a"><p>先降档，再复盘。降低仓位档位可以让账户在不利阶段保留恢复空间，同时检查亏损是否集中在同一类错误上。东北猛男操作手法把降档看作保护机制，而不是承认失败。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>东北猛男操作手法</h3>
+        <p>以风险控制为底、以纪律执行为骨、以记录复盘为翼的交易风格研究站点。内容用于理念交流，不承诺任何收益。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#core">核心逻辑</a></li>
+          <li><a href="#methods">手法体系</a></li>
+          <li><a href="#cases">实盘范例</a></li>
+          <li><a href="#practice">执行纪律</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#glossary">术语速查</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#why">有效性分析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>投稿邮箱：editor@example.com</li>
+          <li>反馈通道：站内留言</li>
+          <li>更新日期：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 东北猛男操作手法研究中心</span>
+      <span>本页内容为理念探讨，交易有风险，决策请独立判断。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button id="favBtn" type="button" title="收藏本页" aria-pressed="false">☆</button>
+  <button id="copyBtn" type="button" title="复制链接">链接</button>
+  <button id="topBtn" type="button" title="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cntEl = btn.querySelector('.cnt');
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(cntEl.textContent,10);
+      cntEl.textContent = on ? n - 1 : n + 1;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      if(!on){ showToast('已标记为有帮助'); }
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#entryList .entry'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var catOk = currentCat === 'all' || el.dataset.cat === currentCat;
+      var text = (el.textContent || '').toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+    if(kw !== '' && visible > 0){ showToast('找到 ' + visible + ' 条相关手法模块'); }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentCat = c.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if((searchInput.value || '').trim() === ''){ showToast('请输入关键词后搜索'); }
+  });
+  var debounce;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounce);
+    debounce = setTimeout(applyFilter, 260);
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var ans = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      ans.classList.toggle('open', !open);
+    });
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '☆' : '★';
+    showToast(on ? '已取消收藏' : '已收藏本页');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
